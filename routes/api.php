@@ -19,6 +19,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('/me', [AuthController::class, 'me']);
     Route::post('/logout', [AuthController::class, 'logout']);
 
+    Route::post('places/resolve-map-url', [PlaceController::class, 'resolveMapUrl']);
     Route::apiResource('places', PlaceController::class);
     Route::apiResource('routines', RoutineController::class);
     Route::apiResource('routine-occurrences', RoutineOccurrenceController::class);
